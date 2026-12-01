@@ -53,6 +53,9 @@ bind 'set colored-completion-prefix on'
 bind 'set colored-stats on'
 bind 'set show-all-if-ambiguous on'
 
+bind 'set show-all-if-unmodified on'
+# bind '"\t": menu-complete'
+
 _bind_terminal_key() {
   local key_sequence="${1}"
   local readline_function="${2}"
